@@ -19,44 +19,67 @@ eventools.io delivers professional-grade production tools at a fraction of the c
 - **Flexible pricing** for freelancers, teams, and agencies
 
 ### Purpose-Built, Not Generic
-While generic project management tools force you to adapt your workflow to their structure, eventools.io is purpose-built for live event production. Every feature is designed around real production workflows—from run of show execution to speaker timing, from AI-powered teleprompter to real-time collaboration.
+While generic project management tools force you to adapt your workflow to their structure, eventools.io is purpose-built for live event production. Every feature is designed around real production workflows—from run of show execution to speaker timing, from AI-powered teleprompter to production scheduling.
 
 We're not Eventbrite or Luma—we're the tools the crew uses *behind* the event.
 
 ### Unified Vision
 One platform. One login. Built for the complete production lifecycle.
 
-eventools.io is designed as a unified ecosystem where all production workflows live together. Currently launching with live show execution features, with additional specialized tools planned for the complete production workflow.
+eventools.io is designed as a unified ecosystem where all production workflows live together. Currently in alpha with two fully-featured platforms, with additional specialized tools planned for the complete production workflow.
 
 ---
 
-## Current Features & Roadmap
+## Current Features
 
-eventools.io is launching with powerful live show execution capabilities, with a vision to become the complete production workflow platform.
+eventools.io is currently in **alpha** with two production-ready platforms.
 
-### Available Now
+### Showtools - Live Show Execution
 
-**Live Show Execution (showtools)**
-- Run of show editor with drag-and-drop
-- Real-time teleprompter with **AI-powered speech-to-text**
-- Speaker timer with chroma key support
-- Public sharing with QR codes
-- PDF export with custom branding
-- Team collaboration and real-time sync
+Professional tools for running live events in real-time.
 
-### Planned Features
+| Feature | Description |
+|---------|-------------|
+| **Rundowns** | Drag-and-drop run-of-show editor with sub-cues, segments, version tagging, AI generation, file import (Excel/CSV/PDF), bulk sharing, and PDF/QR export |
+| **Teleprompter** | AI-powered teleprompter with Deepgram Nova-3 speech-to-text, voice-tracked auto-scrolling, script deviation detection, confidence monitor, and AI script formatting |
+| **Speaker Timer** | Multi-preset countdown timers with color warnings, real-time sync across devices, and public display support |
+| **Live Captions** | Real-time captioning via AssemblyAI streaming with multi-language support, transcript export (TXT/SRT/VTT), and AI-powered session summaries |
+
+### Prodtools - Production Documentation
+
+Comprehensive production planning and documentation tools.
+
+| Feature | Description |
+|---------|-------------|
+| **Venues** | Venue and room management with Google Places address autocomplete, personnel contacts, and coordinate mapping |
+| **Production Schedules** | Multi-day production schedules with custom columns, crew assignments, templates, version tagging, real-time collaboration, and PDF/Excel export |
+| **Flowsheets** | Room-centric session planning grid with multi-day support, equipment tracking, real-time collaboration, and Excel export |
+| **Labor Schedules** | Crew scheduling with custom crew types, call/wrap time tracking, meal breaks, cost calculation, and PDF/Excel export |
+| **Trucking Schedules** | Truck arrival/departure tracking with driver information, equipment manifests, and multi-day support |
+
+### Cross-Platform Features
+
+- **Real-time collaboration** - Multiple team members editing simultaneously with live sync
+- **Public sharing** - Token-based access with optional password protection and expiration
+- **Version tagging** - Track document versions (Draft, v1, v2, Final)
+- **PDF/Excel export** - Professional exports with column selection
+- **QR code generation** - Quick mobile access for on-site crew
+- **Keyboard shortcuts** - Full keyboard navigation throughout
+
+---
+
+## Planned Features
 
 The eventools.io roadmap includes expanding into a complete production ecosystem:
 
 | Planned Module | Focus |
 |----------------|-------|
-| **Production Documentation** | Show files, run sheets, contact lists, production schedules |
-| **Audio Engineering** | Input lists, stage plots, system design documentation |
-| **Video Production** | Pixel mapping, LED wall management, content plans, playlists |
-| **Lighting Design** | Light plots, fixture management, magic sheets, cue lists |
-| **Financial Management** | Budget tracking, quotes, invoicing, financial reports |
-| **Equipment Management** | Asset tracking and inventory management |
-| **Crew Scheduling** | Professional marketplace and labor management |
+| **Audio Engineering (soundtools)** | Input lists, stage plots, system design documentation |
+| **Video Production (vidtools)** | Pixel mapping, LED wall management, content plans, playlists |
+| **Lighting Design (lightools)** | Light plots, fixture management, magic sheets, cue lists |
+| **Financial Management (budgetools)** | Budget tracking, quotes, invoicing, financial reports |
+| **Equipment Management (inventorytools)** | Asset tracking and inventory management |
+| **Professional Marketplace (labortools)** | Crew scheduling and professional marketplace |
 
 ---
 
@@ -66,7 +89,8 @@ The eventools.io roadmap includes expanding into a complete production ecosystem
 - **Significantly more affordable** with accessible pricing for freelancers and small teams
 - **Modern tech stack** with faster performance and real-time collaboration
 - **AI-powered teleprompter** with advanced speech-to-text and script deviation detection
-- **Vision for complete ecosystem** - not just run-of-show, but full production workflow
+- **Production documentation** - Not just run-of-show, but schedules, flowsheets, labor, and trucking
+- **Vision for complete ecosystem** - Full production workflow integration
 
 ### vs. AV Project Management Tools (Jetbuilt, D-Tools, XTEN-AV)
 - **Production execution focused**, not AV system design/installation
@@ -77,7 +101,7 @@ The eventools.io roadmap includes expanding into a complete production ecosystem
 - **Advanced AI**: Deepgram Nova-3 speech-to-text with script deviation detection
 - **Integrated workflow**: Part of complete production platform, not isolated tool
 - **Collaboration**: Real-time team collaboration, not just single presenter
-- **Production context**: Connected to run of show, not standalone scripts
+- **Production context**: Connected to run of show and production schedules
 
 ---
 
@@ -89,33 +113,49 @@ State-of-the-art teleprompter with advanced AI features:
 - **Speech-to-text transcription** using Deepgram Nova-3 (industry-leading accuracy)
 - **Voice-tracked auto-scrolling** that matches speaker pace
 - **Script deviation detection** highlights when speakers go off-script
-- **Chroma key support** for green screen integration
+- **Confidence monitor** for presenter cues
+- **AI script formatting** via Claude
 - **High-quality audio** capture with Opus codec at 48kHz
 
 ### Run of Show Editor
 Professional run-of-show management built for live events:
 
 - **Drag-and-drop interface** for easy rundown creation
-- **Timing and cue management** for precise show execution
-- **Speaker timer** with visual countdown and alerts
-- **Flexible formatting** for different event types
-- **Real-time updates** during live shows
+- **Sub-cues and segments** for complex show structures
+- **Timing and cue management** with automatic cumulative times
+- **AI rundown generation** from prompts or existing scripts
+- **File import** from Excel, CSV, and PDF
+- **Version tagging** (Draft, v1, v2, Final)
+- **Bulk sharing** for multiple rundowns at once
+- **Real-time collaboration** during live shows
+
+### Production Scheduling
+Comprehensive production planning tools:
+
+- **Multi-day schedules** for complex productions
+- **Custom columns** tailored to your workflow
+- **Room-centric flowsheets** for venue planning
+- **Crew and labor tracking** with cost calculation
+- **Trucking schedules** for equipment logistics
+- **PDF and Excel export** for client deliverables
 
 ### Real-Time Collaboration
 Multiple team members can work simultaneously with live updates:
 
-- Live cursor tracking shows who's editing what
+- Live sync across all devices
 - Activity feed tracks every change
-- Instant sync across all devices
 - Team management with role-based access control
+- Works on tablets and phones for on-site use
 
 ### Professional Sharing & Export
 Share your work with clients and crew:
 
 - **PDF export** with custom branding for client deliverables
+- **Excel export** for further editing and analysis
 - **Public sharing** with token-based access (no login required)
+- **Password protection** for sensitive documents
 - **QR code generation** for quick mobile access
-- **Private notes** for internal team communication
+- **Expiration dates** for time-limited access
 
 ### Enterprise-Grade Security
 - **SOC 2 certified infrastructure** via Supabase
@@ -166,7 +206,9 @@ eventools.io is built on modern, reliable, and scalable technology:
 ### Backend & Infrastructure
 - **Supabase** (PostgreSQL, Auth, Realtime, Storage, Edge Functions)
 - **Row-Level Security (RLS)** for multi-tenant data isolation
-- **Deepgram Nova-3** for speech-to-text AI
+- **Deepgram Nova-3** for teleprompter speech-to-text
+- **AssemblyAI** for live captions
+- **Claude AI** for rundown generation and script formatting
 - **Netlify** for global CDN and deployment
 
 ### Performance
@@ -190,8 +232,8 @@ Ready to streamline your production workflow?
 
 - **Documentation**: Visit [eventools.io/docs](https://eventools.io) (coming soon)
 - **Support**: Email support@eventools.io
-- **Feature Requests**: [Submit an issue](https://github.com/eventools/eventools/issues/new/choose)
-- **Bug Reports**: [Submit an issue](https://github.com/eventools/eventools/issues/new/choose)
+- **Feature Requests**: [Submit an issue](https://github.com/eventools-io/eventools/issues/new/choose)
+- **Bug Reports**: [Submit an issue](https://github.com/eventools-io/eventools/issues/new/choose)
 
 ---
 
@@ -215,7 +257,7 @@ This repository is for issue tracking and documentation only. The eventools.io p
 ## Connect With Us
 
 - **Website**: [eventools.io](https://eventools.io)
-- **GitHub**: [github.com/eventools/eventools](https://github.com/eventools/eventools)
+- **GitHub**: [github.com/eventools-io/eventools](https://github.com/eventools-io/eventools)
 - **Support**: support@eventools.io
 
 ---

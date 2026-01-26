@@ -1,0 +1,157 @@
+# Issue Types
+- name: bug
+  color: "d73a4a"
+  description: Something isn't working
+
+- name: enhancement
+  color: "a2eeef"
+  description: New feature or request
+
+- name: task
+  color: "6f42c1"
+  description: General task or chore
+
+- name: documentation
+  color: "0075ca"
+  description: Improvements or additions to documentation
+
+- name: question
+  color: "d876e3"
+  description: Further information is requested
+
+# Effort Estimation
+- name: effort-xs
+  color: "c5def5"
+  description: "Extra small - Less than 1 hour"
+
+- name: effort-s
+  color: "bfd4f2"
+  description: "Small - 1-4 hours"
+
+- name: effort-m
+  color: "d4c5f9"
+  description: "Medium - 4-8 hours"
+
+- name: effort-l
+  color: "f9d0c4"
+  description: "Large - 1-3 days"
+
+- name: effort-xl
+  color: "e99695"
+  description: "Extra large - 3+ days"
+
+# Feature Areas
+- name: showtools
+  color: "7057ff"
+  description: "Live Show Execution"
+
+- name: prodtools
+  color: "008672"
+  description: "Production Documentation"
+
+- name: soundtools
+  color: "0e8a16"
+  description: "Audio Engineering (planned)"
+
+- name: vidtools
+  color: "1d76db"
+  description: "Video Production (planned)"
+
+- name: lightools
+  color: "fef2c0"
+  description: "Lighting Design (planned)"
+
+- name: budgetools
+  color: "d4c5f9"
+  description: "Financial Management (planned)"
+
+- name: inventorytools
+  color: "f9d0c4"
+  description: "Equipment Management (planned)"
+
+- name: labortools
+  color: "c2e0c6"
+  description: "Crew Scheduling (planned)"
+
+- name: auth
+  color: "e99695"
+  description: "Account / Authentication"
+
+- name: platform
+  color: "5319e7"
+  description: "General Platform"
+
+# Status Labels
+- name: needs-triage
+  color: "ededed"
+  description: "Needs team review and prioritization"
+
+- name: ready
+  color: "0e8a16"
+  description: "Ready to be picked up for development"
+
+- name: confirmed
+  color: "2ea44f"
+  description: "Issue has been confirmed/reproduced"
+
+- name: in-progress
+  color: "fbca04"
+  description: "Currently being worked on"
+
+- name: needs-qa
+  color: "1d76db"
+  description: "Ready for QA/testing"
+
+- name: blocked
+  color: "b60205"
+  description: "Blocked by external dependency or decision"
+
+- name: needs-info
+  color: "d876e3"
+  description: "Waiting for more information from reporter"
+
+- name: wontfix
+  color: "e4e4e4"
+  description: "This will not be worked on"
+
+- name: duplicate
+  color: "cfd3d7"
+  description: "This issue or pull request already exists"
+
+# Request Types (for features)
+- name: new-feature
+  color: "0052cc"
+  description: "Brand new functionality"
+
+- name: ui-ux
+  color: "bfd4f2"
+  description: "User interface or experience improvement"
+
+- name: integration
+  color: "d4c5f9"
+  description: "Third-party integration"
+
+- name: performance
+  color: "f9d0c4"
+  description: "Speed or efficiency improvement"
+
+- name: accessibility
+  color: "0e8a16"
+  description: "Accessibility improvement"
+
+# Special Labels
+- name: good-first-issue
+  color: "7057ff"
+  description: "Good for newcomers"
+
+- name: help-wanted
+  color: "008672"
+  description: "Extra attention is needed"
+
+- name: security
+  color: "b60205"
+  description: "Security-related issue"
+
+- name: breaking-change
+  color: "d93f0b"
+  description: "Introduces breaking changes"

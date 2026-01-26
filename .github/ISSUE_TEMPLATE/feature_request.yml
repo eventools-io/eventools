@@ -1,0 +1,131 @@
+name: Feature Request
+description: Suggest a new feature or enhancement for eventools.io
+title: "[Feature]: "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Feature Request
+        Have an idea to improve eventools? We'd love to hear it! Please provide as much detail as possible.
+
+  - type: dropdown
+    id: feature-area
+    attributes:
+      label: Feature Area
+      description: Which part of eventools does this relate to?
+      options:
+        - showtools - Live Show Execution
+        - prodtools - Production Documentation
+        - soundtools - Audio Engineering (planned)
+        - vidtools - Video Production (planned)
+        - lightools - Lighting Design (planned)
+        - budgetools - Financial Management (planned)
+        - inventorytools - Equipment Management (planned)
+        - labortools - Crew Scheduling (planned)
+        - Account / Authentication
+        - General Platform
+        - New Tool Idea
+        - Not sure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: request-type
+    attributes:
+      label: Request Type
+      description: What kind of feature is this?
+      options:
+        - New Feature - Something that doesn't exist yet
+        - Enhancement - Improvement to an existing feature
+        - Integration - Connect with another tool/service
+        - UI/UX - Interface or experience improvement
+        - Performance - Speed or efficiency improvement
+        - Accessibility - Make the platform more accessible
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What problem does this feature solve? What's the pain point?
+      placeholder: |
+        I'm always frustrated when...
+        Currently there's no way to...
+        The current workflow requires too many steps to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe the feature you'd like to see.
+      placeholder: |
+        I would like to be able to...
+        The feature should...
+        When I click X, it should do Y...
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use Case
+      description: Describe a real-world scenario where you would use this feature.
+      placeholder: |
+        During a typical show day, I need to...
+        When preparing production documents, I often...
+        Example scenario:
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Current Workaround / Alternatives
+      description: How do you currently accomplish this task? What alternatives have you considered?
+      placeholder: |
+        Currently I work around this by...
+        I've tried using X but it doesn't...
+        There's no good workaround right now...
+    validations:
+      required: false
+
+  - type: textarea
+    id: mockups
+    attributes:
+      label: Mockups / Examples
+      description: |
+        Add mockups, wireframes, or examples from other tools.
+        Drag and drop images directly into this area.
+      placeholder: Drag and drop images here, or describe the UI you envision...
+    validations:
+      required: false
+
+  - type: dropdown
+    id: user-impact
+    attributes:
+      label: Who would benefit?
+      description: How many users would this feature help?
+      options:
+        - Everyone - All eventools users
+        - Most users - Majority of users
+        - Specific role - Audio engineers, lighting designers, etc.
+        - Power users - Advanced users only
+        - Just me - Personal preference
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Any other context, links, or references that might help.
+      placeholder: |
+        Related issues: #...
+        Similar feature in other tools: ...
+        Additional notes: ...
+    validations:
+      required: false

@@ -1,0 +1,150 @@
+name: Bug Report
+description: Report a bug or issue with eventools.io
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Bug Report
+        Thanks for taking the time to report a bug. Please fill out the information below to help us investigate.
+
+  - type: dropdown
+    id: feature-area
+    attributes:
+      label: Feature Area
+      description: Which part of eventools is affected?
+      options:
+        - showtools - Live Show Execution
+        - prodtools - Production Documentation
+        - soundtools - Audio Engineering (planned)
+        - vidtools - Video Production (planned)
+        - lightools - Lighting Design (planned)
+        - budgetools - Financial Management (planned)
+        - inventorytools - Equipment Management (planned)
+        - labortools - Crew Scheduling (planned)
+        - Account / Authentication
+        - General Platform
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: A clear and concise description of what the bug is.
+      placeholder: Describe what's happening and what you expected to happen instead...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Detailed steps to reproduce the issue.
+      placeholder: |
+        1. Go to '...'
+        2. Click on '...'
+        3. Scroll down to '...'
+        4. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen?
+      placeholder: Describe the expected behavior...
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+      description: What actually happened?
+      placeholder: Describe what actually happened...
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+      description: What browser are you using?
+      placeholder: "e.g., Chrome 120, Safari 17, Firefox 121"
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating System
+      description: What OS are you using?
+      placeholder: "e.g., macOS Sonoma, Windows 11, iOS 17"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      description: What device are you using?
+      placeholder: "e.g., MacBook Pro 14\", iPhone 15 Pro, Desktop PC"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: reproducibility
+    attributes:
+      label: Reproducibility
+      description: How often does this bug occur?
+      options:
+        - Always (100%)
+        - Often (75%+)
+        - Sometimes (25-75%)
+        - Rarely (<25%)
+        - Unable to reproduce consistently
+    validations:
+      required: true
+
+  - type: textarea
+    id: console-errors
+    attributes:
+      label: Console Errors
+      description: Any errors from the browser console? (Press F12 > Console tab)
+      render: shell
+      placeholder: Paste any console errors here...
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots / Screen Recording
+      description: |
+        Add screenshots or screen recordings to help illustrate the issue.
+        Drag and drop images/videos directly into this area.
+      placeholder: Drag and drop images or videos here...
+    validations:
+      required: false
+
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Workaround
+      description: Have you found any workaround for this issue?
+      placeholder: Describe any workaround you've found, or write "None" if there isn't one...
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Any other context about the problem (related issues, when it started, etc.)
+      placeholder: Any additional information...
+    validations:
+      required: false
