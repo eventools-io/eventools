@@ -13,7 +13,7 @@ Built by event pros, for event pros.
 ### Affordability Without Compromise
 eventools.io delivers professional-grade production tools at a fraction of the cost of enterprise competitors. No more choosing between quality tools and your budget—get both.
 
-- **Significantly more affordable** than competitors like Shoflo ($500-$1000+/year)
+- **Significantly more affordable** than competitors like Shoflo (~$1000/year)
 - **No hidden fees** or expensive add-ons
 - **Free trial available**
 - **Flexible pricing** for freelancers, teams, and agencies
@@ -54,7 +54,7 @@ Comprehensive production planning and documentation tools.
 | **Venues** | Venue and room management with Google Places address autocomplete, personnel contacts, and coordinate mapping |
 | **Production Schedules** | Multi-day production schedules with custom columns, crew assignments, templates, version tagging, real-time collaboration, and PDF/Excel export |
 | **Flowsheets** | Room-centric session planning grid with multi-day support, equipment tracking, real-time collaboration, and Excel export |
-| **Labor Schedules** | Crew scheduling with custom crew types, call/wrap time tracking, meal breaks, cost calculation, and PDF/Excel export |
+| **Labor Schedules** | Crew scheduling with custom crew types, call/wrap time tracking, meal breaks, cost calculation, and PDF export |
 | **Trucking Schedules** | Truck arrival/departure tracking with driver information, equipment manifests, and multi-day support |
 
 ### Cross-Platform Features
@@ -85,7 +85,7 @@ The eventools.io roadmap includes expanding into a complete production ecosystem
 
 ## What Makes Us Different
 
-### vs. Shoflo/LASSO ($500-$1000+/year)
+### vs. Shoflo/LASSO (~$1000/year)
 - **Significantly more affordable** with accessible pricing for freelancers and small teams
 - **Modern tech stack** with faster performance and real-time collaboration
 - **AI-powered teleprompter** with advanced speech-to-text and script deviation detection
@@ -114,7 +114,7 @@ State-of-the-art teleprompter with advanced AI features:
 - **Voice-tracked auto-scrolling** that matches speaker pace
 - **Script deviation detection** highlights when speakers go off-script
 - **Confidence monitor** for presenter cues
-- **AI script formatting** via Claude
+- **AI script formatting** for clean, professional scripts
 - **High-quality audio** capture with Opus codec at 48kHz
 
 ### Run of Show Editor
@@ -208,12 +208,12 @@ eventools.io is built on modern, reliable, and scalable technology:
 - **Row-Level Security (RLS)** for multi-tenant data isolation
 - **Deepgram Nova-3** for teleprompter speech-to-text
 - **AssemblyAI** for live captions
-- **Claude AI** for rundown generation and script formatting
+- **Google Gemini** for AI rundown generation and script formatting
 - **Netlify** for global CDN and deployment
 
 ### Performance
 - **Sub-second page loads** with code splitting
-- **Offline-first architecture** with automatic sync
+- **Optimistic updates** for fast, responsive interactions
 - **Real-time updates** via WebSocket connections
 - **Mobile-optimized** for tablets and phones on-site
 
